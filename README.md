@@ -16,3 +16,5 @@ Predicting next-month credit card default for 30,000 customers and showing which
 ### Week 1
 - Data load check: ![load check](docs/evidence/w1_load_check.png)
 - Category code fixes: ![code fixes](docs/evidence/w1_code_fixes.png)
+- Feature summary: ![features](docs/evidence/w1_features.png)
+-EDA highlights: ![eda](docs/evidence/w1_eda.png)
