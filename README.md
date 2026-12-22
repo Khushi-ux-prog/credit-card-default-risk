@@ -15,6 +15,17 @@ Predicting next-month credit card default for 30,000 customers and showing which
 
 ### Week 1
 - Data load check: ![load check](docs/evidence/w1_load_check.png)
+
 - Category code fixes: ![code fixes](docs/evidence/w1_code_fixes.png)
+
 - Feature summary: ![features](docs/evidence/w1_features.png)
+
 - EDA highlights: ![eda](docs/evidence/w1_eda.png)
+
+### Week 2
+- Row-count reconciliation: ![row counts](docs/evidence/w2_rowcounts.png)
+- Database design (ERD): ![erd](docs/erd.png)
+
+## Tools & References
+- Claude (Anthropic) was used for guidance, explanations and code review. I ran and checked all code and can explain it.
+- UCI Machine Learning Repository: Default of Credit Card Clients (Yeh & Lien, 2009)
