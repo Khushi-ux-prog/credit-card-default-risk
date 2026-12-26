@@ -25,6 +25,8 @@ Predicting next-month credit card default for 30,000 customers and showing which
 ### Week 2
 - Row-count reconciliation: ![row counts](docs/evidence/w2_rowcounts.png)
 - Database design (ERD): ![erd](docs/erd.png)
+- Tier default rates: ![tier rates](docs/evidence/w2_tier_rates.png)
+- Delinquency ranking: ![delinquency rank](docs/evidence/w2_delinquency_rank.png)
 
 ## Tools & References
 - Claude (Anthropic) was used for guidance, explanations and code review. I ran and checked all code and can explain it.
