@@ -1,4 +1,5 @@
-
+-- q03: default rate for each credit limit tier (Low, Medium, High, Premium)
+-- Tier cut-offs are the quartiles of the credit limit: 50,000 / 140,000 / 240,000
 
 WITH tiered AS ( 
      SELECT customer_id, limit_bal, default_next_month, 
