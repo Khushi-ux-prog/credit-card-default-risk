@@ -1,6 +1,7 @@
 -- q04: rolling 3-month and 6-month delinquency severity (sum of overdue months)
 -- Takes the latest month for each customer, groups them into severity bands, shows default rate per band
 
+-- rolling: add up overdue months over the last 3 and over the last 6 months, for every customer and month
 WITH rolling AS (
     SELECT customer_id, month_index,
           SUM(delay_months) OVER (PARTITION BY customer_id ORDER BY month_index DESC
@@ -8,10 +9,12 @@ WITH rolling AS (
 		  SUM(delay_months) OVER (PARTITION BY customer_id ORDER BY month_index DESC
                                  ROWS BETWEEN 5 PRECEDING AND CURRENT ROW) AS severity_6m
 	FROM repayment_status
+--- latest: keep only September (month_index = 1), one row per customer
 ),latest AS (
    SELECT customer_id, severity_3m, severity_6m
   FROM rolling
  WHERE month_index = 1
+-- banded: group the 6-month severity into bands and add the default flag
 ), banded AS (
   SELECT l.customer_id, c.default_next_month,
         CASE WHEN l.severity_6m = 0 THEN '1: none'
